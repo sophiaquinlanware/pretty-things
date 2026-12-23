@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>here are a few of my favorite things</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <ul id="grid" class="grid"></ul>
+    <ul id="grid-loop" class="grid grid-loop" aria-hidden="true"></ul>
+  </main>
+
+  <button type="button" id="present" class="present" aria-label="Full screen" title="Full screen (F)">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <button type="button" id="drift" class="present drift" aria-label="Scroll slowly" title="Scroll slowly (Space)">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path class="go" d="M8 5v14l11-7z" fill="currentColor"/><path class="stop" d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor"/></svg>
+  </button>
+
+  <dialog id="viewer" class="viewer" aria-label="Photo viewer">
+    <button type="button" class="viewer-btn viewer-close" data-action="close" aria-label="Close">&times;</button>
+    <button type="button" class="viewer-btn viewer-prev" data-action="prev" aria-label="Previous photo">&#8249;</button>
+    <figure>
+      <img id="viewer-img" alt="">
+      <video id="viewer-video" controls playsinline hidden></video>
+      <figcaption id="viewer-caption"></figcaption>
+    </figure>
+    <button type="button" class="viewer-btn viewer-next" data-action="next" aria-label="Next photo">&#8250;</button>
+  </dialog>
+
+  <script src="photos.js"></script>
+  <script src="gallery.js"></script>
+</body>
+</html>
